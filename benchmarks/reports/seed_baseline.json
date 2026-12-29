@@ -1,0 +1,72 @@
+{
+  "k": 5,
+  "embedding": "hashing",
+  "reranker": "lexical",
+  "retrieval": [
+    {
+      "config": "bm25",
+      "precision": 0.22285714285714286,
+      "recall": 1.0,
+      "ndcg": 0.9221057210165029,
+      "mrr": 0.8976190476190476,
+      "latency_ms": 56.25946000052084
+    },
+    {
+      "config": "dense",
+      "precision": 0.2057142857142857,
+      "recall": 0.9285714285714286,
+      "ndcg": 0.9284362397550332,
+      "mrr": 0.9428571428571428,
+      "latency_ms": 0.23420000049684728
+    },
+    {
+      "config": "hybrid",
+      "precision": 0.21714285714285717,
+      "recall": 0.9714285714285714,
+      "ndcg": 0.9446173231898529,
+      "mrr": 0.9357142857142857,
+      "latency_ms": 0.40717714333108496
+    },
+    {
+      "config": "hybrid_rerank",
+      "precision": 0.22285714285714286,
+      "recall": 1.0,
+      "ndcg": 0.9199554382906047,
+      "mrr": 0.8961904761904762,
+      "latency_ms": 2.6024314275543605
+    }
+  ],
+  "chunking": [
+    {
+      "config": "fixed (21 chunks)",
+      "precision": 0.2742857142857143,
+      "recall": 1.0,
+      "ndcg": 0.9362462442189007,
+      "mrr": 0.9152380952380952,
+      "latency_ms": 3.2378885712075447
+    },
+    {
+      "config": "recursive (26 chunks)",
+      "precision": 0.2285714285714286,
+      "recall": 1.0,
+      "ndcg": 0.9461116509708257,
+      "mrr": 0.9295238095238095,
+      "latency_ms": 2.614811428689531
+    },
+    {
+      "config": "structure_aware (33 chunks)",
+      "precision": 0.2342857142857143,
+      "recall": 0.9714285714285714,
+      "ndcg": 0.8913840097191761,
+      "mrr": 0.8676190476190476,
+      "latency_ms": 2.949682855978608
+    }
+  ],
+  "faithfulness": {
+    "queries": 35,
+    "mean_faithfulness": 0.8619047619047616,
+    "answers_fully_faithful": 7,
+    "uncited_claims": 0,
+    "invalid_citations": 0
+  }
+}

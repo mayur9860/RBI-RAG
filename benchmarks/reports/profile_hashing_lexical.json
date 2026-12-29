@@ -1,0 +1,89 @@
+{
+  "stage_latency": {
+    "corpus_chunks": 330,
+    "active_chunks": 330,
+    "runs": 60,
+    "top_k": 5,
+    "candidate_k": 40,
+    "embedding_provider": "hashing",
+    "embedding_model": "hashing:1024",
+    "reranker_provider": "lexical",
+    "stages": {
+      "bm25_ms": {
+        "mean": 0.893,
+        "p50": 0.847,
+        "p95": 1.353,
+        "p99": 1.689
+      },
+      "dense_ms": {
+        "mean": 0.412,
+        "p50": 0.385,
+        "p95": 0.658,
+        "p99": 0.796
+      },
+      "rrf_ms": {
+        "mean": 0.064,
+        "p50": 0.06,
+        "p95": 0.099,
+        "p99": 0.134
+      },
+      "rerank_ms": {
+        "mean": 2.999,
+        "p50": 2.919,
+        "p95": 3.966,
+        "p99": 4.68
+      },
+      "total_retrieval_ms": {
+        "mean": 4.369,
+        "p50": 4.138,
+        "p95": 5.79,
+        "p99": 6.558
+      },
+      "llm_ms": {
+        "mean": 189.752,
+        "p50": 171.172,
+        "p95": 265.495,
+        "p99": 275.243
+      }
+    }
+  },
+  "throughput_qps": {
+    "c=1": {
+      "concurrency": 1,
+      "requests": 60,
+      "wall_seconds": 0.277,
+      "qps": 216.32,
+      "latency_ms": {
+        "mean": 4.561,
+        "p50": 4.425,
+        "p95": 5.758,
+        "p99": 6.451
+      }
+    },
+    "c=4": {
+      "concurrency": 4,
+      "requests": 60,
+      "wall_seconds": 0.315,
+      "qps": 190.29,
+      "latency_ms": {
+        "mean": 19.876,
+        "p50": 18.73,
+        "p95": 36.425,
+        "p99": 50.676
+      }
+    },
+    "c=8": {
+      "concurrency": 8,
+      "requests": 60,
+      "wall_seconds": 0.32,
+      "qps": 187.3,
+      "latency_ms": {
+        "mean": 34.351,
+        "p50": 33.753,
+        "p95": 64.741,
+        "p99": 101.115
+      }
+    }
+  },
+  "qps_mode": "hybrid_rerank"
+}

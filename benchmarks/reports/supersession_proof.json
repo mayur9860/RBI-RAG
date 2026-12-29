@@ -1,0 +1,242 @@
+{
+  "server_restarted": false,
+  "server_pid": 20524,
+  "query": "How often must banks carry out periodic KYC updation for high risk customers?",
+  "note": "Proof executed against isolated SQLite DB using exact RBI-format seed pair (2016 KYC base + 2026 amendment) via live FastAPI upload endpoints; real 16-PDF RBI corpus DB remains untouched.",
+  "before_amendment": {
+    "upload_response": {
+      "status": "indexed",
+      "detail": "Indexed 7 chunks as version 1",
+      "document": {
+        "document_id": "207b063f-9a8a-4653-b343-8ca87d4ffcce",
+        "version_id": "7a6cd5d7-c570-4a3d-9e33-2c0a1c24175b",
+        "doc_number": "RBI/DBR/2015-16/18",
+        "title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+        "version_number": 1,
+        "chunks_created": 7,
+        "chunks_deprecated": 0,
+        "superseded_version_id": null,
+        "skipped": false,
+        "reason": ""
+      },
+      "index": {
+        "documents": 1,
+        "chunks_total": 7,
+        "chunks_active": 7,
+        "chunks_deprecated": 0,
+        "tables_indexed": 1
+      }
+    },
+    "index_stats": {
+      "documents": 1,
+      "chunks_total": 7,
+      "chunks_active": 7,
+      "chunks_deprecated": 0,
+      "tables_indexed": 1
+    },
+    "base_doc_chunk_count": 7,
+    "base_doc_active_chunk_count": 7,
+    "top_results": [
+      {
+        "doc_number": "RBI/DBR/2015-16/18",
+        "status": "active",
+        "section_ref": "6. Periodic Updation of KYC",
+        "score": 0.3584,
+        "snippet": "[Section: 6. Periodic Updation of KYC] 6. Periodic Updation of KYC 6.1 Regulated Entities shall carry out periodic updation of KYC at least once in every two years for high risk customers, once in every eight years for m"
+      },
+      {
+        "doc_number": "RBI/DBR/2015-16/18",
+        "status": "active",
+        "section_ref": "5. Customer Identification Procedure",
+        "score": 0.1662,
+        "snippet": "[Section: 5. Customer Identification Procedure] 5. Customer Identification Procedure 5.1 Regulated Entities shall undertake identification of customers at the time of commencement of an account-based relationship, when c"
+      },
+      {
+        "doc_number": "RBI/DBR/2015-16/18",
+        "status": "active",
+        "section_ref": "8. Enhanced and Simplified Due Diligence > 8.1 Enhanced due diligence measures shall be applied to accounts of Politically Exposed Persons, non-face-to-face customers, and any customer categorised as high risk.",
+        "score": 0.1608,
+        "snippet": "[Section: 8. Enhanced and Simplified Due Diligence > 8.1 Enhanced due diligence measures shall be applied to accounts of Politically Exposed Persons, non-face-to-face customers, and any customer categorised as high risk."
+      },
+      {
+        "doc_number": "RBI/DBR/2015-16/18",
+        "status": "active",
+        "section_ref": "11. Money Laundering and Terrorist Financing Risk Assessment",
+        "score": 0.1494,
+        "snippet": "[Section: 11. Money Laundering and Terrorist Financing Risk Assessment] 11. Money Laundering and Terrorist Financing Risk Assessment 11.1 Regulated Entities shall carry out a Money Laundering and Terrorist Financing Risk"
+      }
+    ]
+  },
+  "after_amendment": {
+    "upload_response": {
+      "status": "indexed",
+      "detail": "Indexed 5 chunks as version 1; 1 chunks from the previous version were marked deprecated",
+      "document": {
+        "document_id": "46a4d12f-8055-4086-bdd8-e450e053a3e7",
+        "version_id": "66cf349f-fff1-4e61-953f-4a39e4c687ee",
+        "doc_number": "RBI/2026-27/88",
+        "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2026",
+        "version_number": 1,
+        "chunks_created": 5,
+        "chunks_deprecated": 1,
+        "superseded_version_id": "7a6cd5d7-c570-4a3d-9e33-2c0a1c24175b",
+        "skipped": false,
+        "reason": ""
+      },
+      "index": {
+        "documents": 2,
+        "chunks_total": 13,
+        "chunks_active": 12,
+        "chunks_deprecated": 1,
+        "tables_indexed": 2
+      }
+    },
+    "index_stats": {
+      "documents": 2,
+      "chunks_total": 13,
+      "chunks_active": 12,
+      "chunks_deprecated": 1,
+      "tables_indexed": 2
+    },
+    "base_doc_v1_before_chunks": 7,
+    "base_doc_v1_after_chunks": 8,
+    "base_doc_v1_after_active_chunks": 7,
+    "straddling_chunk_split_occurred": true,
+    "superseded_by_id": "66cf349f-fff1-4e61-953f-4a39e4c687ee",
+    "default_mode_search": {
+      "include_deprecated": false,
+      "statuses": [
+        "active",
+        "active",
+        "active",
+        "active"
+      ],
+      "contains_superseded_two_years_clause": true,
+      "contains_amended_three_years_clause": true,
+      "top_results": [
+        {
+          "doc_number": "RBI/2026-27/88",
+          "status": "active",
+          "section_ref": "1. Amendment to periodic updation of KYC",
+          "score": 0.394,
+          "snippet": "[Section: 1. Amendment to periodic updation of KYC] 1. Amendment to periodic updation of KYC 1.1 Regulated Entities shall carry out periodic updation of KYC at least once in every three years for high risk customers, onc"
+        },
+        {
+          "doc_number": "RBI/DBR/2015-16/18",
+          "status": "active",
+          "section_ref": "7. Risk Categorisation",
+          "score": 0.3449,
+          "snippet": "[Section: 6. Periodic Updation of KYC] 7. Risk Categorisation 7.1 Regulated Entities shall undertake risk categorisation of customers as low, medium or high risk based on parameters such as customer's identity, social/fi"
+        },
+        {
+          "doc_number": "RBI/2026-27/88",
+          "status": "active",
+          "section_ref": "RBI/2026-27/88",
+          "score": 0.217,
+          "snippet": "[Section: RBI/2026-27/88] RBI/2026-27/88 DOR.AML.REC.42/14.01.001/2026-27 Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2026 18 September 2026 To All Commercial Banks (including Regi"
+        },
+        {
+          "doc_number": "RBI/DBR/2015-16/18",
+          "status": "active",
+          "section_ref": "5. Customer Identification Procedure",
+          "score": 0.1745,
+          "snippet": "[Section: 5. Customer Identification Procedure] 5. Customer Identification Procedure 5.1 Regulated Entities shall undertake identification of customers at the time of commencement of an account-based relationship, when c"
+        }
+      ]
+    },
+    "audit_mode_search": {
+      "include_deprecated": true,
+      "statuses": [
+        "deprecated",
+        "active",
+        "active",
+        "active"
+      ],
+      "contains_superseded_two_years_clause": true,
+      "top_results": [
+        {
+          "doc_number": "RBI/DBR/2015-16/18",
+          "status": "deprecated",
+          "section_ref": "6. Periodic Updation of KYC",
+          "score": 0.3969,
+          "snippet": "6. Periodic Updation of KYC 6.1 Regulated Entities shall carry out periodic updation of KYC at least once in every two years for high risk customers, once in every eight years for medium risk customers and once in every "
+        },
+        {
+          "doc_number": "RBI/2026-27/88",
+          "status": "active",
+          "section_ref": "1. Amendment to periodic updation of KYC",
+          "score": 0.394,
+          "snippet": "[Section: 1. Amendment to periodic updation of KYC] 1. Amendment to periodic updation of KYC 1.1 Regulated Entities shall carry out periodic updation of KYC at least once in every three years for high risk customers, onc"
+        },
+        {
+          "doc_number": "RBI/DBR/2015-16/18",
+          "status": "active",
+          "section_ref": "7. Risk Categorisation",
+          "score": 0.3398,
+          "snippet": "[Section: 6. Periodic Updation of KYC] 7. Risk Categorisation 7.1 Regulated Entities shall undertake risk categorisation of customers as low, medium or high risk based on parameters such as customer's identity, social/fi"
+        },
+        {
+          "doc_number": "RBI/2026-27/88",
+          "status": "active",
+          "section_ref": "RBI/2026-27/88",
+          "score": 0.2148,
+          "snippet": "[Section: RBI/2026-27/88] RBI/2026-27/88 DOR.AML.REC.42/14.01.001/2026-27 Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2026 18 September 2026 To All Commercial Banks (including Regi"
+        }
+      ]
+    },
+    "documents_metadata": [
+      {
+        "id": "46a4d12f-8055-4086-bdd8-e450e053a3e7",
+        "doc_number": "RBI/2026-27/88",
+        "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2026",
+        "regulator": "RBI",
+        "category": "Master Circular",
+        "source_url": null,
+        "versions": [
+          {
+            "id": "66cf349f-fff1-4e61-953f-4a39e4c687ee",
+            "version_number": 1,
+            "status": "active",
+            "published_date": "2026-09-18",
+            "effective_date": null,
+            "chunker": "structure_aware",
+            "chunk_count": 5,
+            "active_chunk_count": 5,
+            "supersedes_id": "7a6cd5d7-c570-4a3d-9e33-2c0a1c24175b",
+            "superseded_by_id": null
+          }
+        ]
+      },
+      {
+        "id": "207b063f-9a8a-4653-b343-8ca87d4ffcce",
+        "doc_number": "RBI/DBR/2015-16/18",
+        "title": "Master Direction - Know Your Customer (KYC) Direction, 2016",
+        "regulator": "RBI",
+        "category": "Master Circular",
+        "source_url": null,
+        "versions": [
+          {
+            "id": "7a6cd5d7-c570-4a3d-9e33-2c0a1c24175b",
+            "version_number": 1,
+            "status": "active",
+            "published_date": "2016-02-25",
+            "effective_date": null,
+            "chunker": "structure_aware",
+            "chunk_count": 8,
+            "active_chunk_count": 7,
+            "supersedes_id": null,
+            "superseded_by_id": "66cf349f-fff1-4e61-953f-4a39e4c687ee"
+          }
+        ]
+      }
+    ]
+  },
+  "assertions": {
+    "default_excludes_deprecated": true,
+    "default_excludes_old_two_years_rule": false,
+    "default_returns_new_three_years_rule": true,
+    "audit_includes_deprecated": true,
+    "audit_surfaces_old_two_years_rule": true,
+    "partial_supersession_kept_active_chunks": true
+  }
+}

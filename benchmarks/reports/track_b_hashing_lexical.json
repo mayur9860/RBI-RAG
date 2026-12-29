@@ -1,0 +1,91 @@
+{
+  "stack": "hashing+lexical",
+  "k": 5,
+  "queries": 14,
+  "retrieval": {
+    "bm25": {
+      "precision@5": 0.1429,
+      "recall@5": 0.5536,
+      "ndcg@10": 0.4365,
+      "mrr": 0.4107,
+      "latency_ms": 105.82
+    },
+    "dense": {
+      "precision@5": 0.1,
+      "recall@5": 0.3929,
+      "ndcg@10": 0.3145,
+      "mrr": 0.3214,
+      "latency_ms": 0.29
+    },
+    "hybrid": {
+      "precision@5": 0.1286,
+      "recall@5": 0.5357,
+      "ndcg@10": 0.4717,
+      "mrr": 0.4786,
+      "latency_ms": 1.01
+    },
+    "hybrid_rerank": {
+      "precision@5": 0.1,
+      "recall@5": 0.3929,
+      "ndcg@10": 0.3405,
+      "mrr": 0.3452,
+      "latency_ms": 3.67
+    }
+  },
+  "refusal": {
+    "total_unanswerable": 6,
+    "refused_count": 2,
+    "refusal_accuracy": 0.3333,
+    "details": [
+      {
+        "id": "u01",
+        "text": "What is the current US Federal Reserve discount window primary credit interest rate?",
+        "refused": false,
+        "top_score": 0.2449,
+        "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- 3961/03.64.00/ 2010-11 March 18,"
+      },
+      {
+        "id": "u02",
+        "text": "What are the SEBI total expense ratio slabs for equity mutual funds in 2026?",
+        "refused": false,
+        "top_score": 0.287,
+        "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- Equity Linked Mutual Funds Purch"
+      },
+      {
+        "id": "u03",
+        "text": "What is the GST penalty for late filing of GSTR-9 annual returns by manufacturing firms?",
+        "refused": true,
+        "top_score": 0.2719,
+        "answer_preview": "The indexed circulars do not contain enough information to answer this.\n\nThis is informational only, not legal or financial advice."
+      },
+      {
+        "id": "u04",
+        "text": "What is the capital gains tax rate on cryptocurrency mining rewards in the European Union?",
+        "refused": false,
+        "top_score": 0.243,
+        "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- Capital funds prescribed by othe"
+      },
+      {
+        "id": "u05",
+        "text": "When is the redemption maturity date for the 2026-27 Sovereign Gold Bond Tranche IV?",
+        "refused": true,
+        "top_score": 0.2553,
+        "answer_preview": "The indexed circulars do not contain enough information to answer this.\n\nThis is informational only, not legal or financial advice."
+      },
+      {
+        "id": "u06",
+        "text": "What is the minimum FAA pilot flight-hour requirement for commercial jet certification?",
+        "refused": false,
+        "top_score": 0.1897,
+        "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- The report of the statutory audi"
+      }
+    ]
+  },
+  "faithfulness": {
+    "queries": 14,
+    "mean_faithfulness": 0.8905,
+    "answers_fully_faithful": 5,
+    "uncited_claims": 0,
+    "invalid_citations": 0
+  }
+}

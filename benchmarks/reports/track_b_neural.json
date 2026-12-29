@@ -1,0 +1,87 @@
+{
+  "stack": "BAAI/bge-small-en-v1.5 + BAAI/bge-reranker-base (CPU)",
+  "k": 5,
+  "candidate_k": 20,
+  "queries": 14,
+  "retrieval": {
+    "bm25": {
+      "precision@5": 0.1429,
+      "recall@5": 0.5536,
+      "ndcg@10": 0.4365,
+      "mrr": 0.4107,
+      "latency_ms": 1.14
+    },
+    "dense": {
+      "precision@5": 0.1429,
+      "recall@5": 0.6071,
+      "ndcg@10": 0.4443,
+      "mrr": 0.4214,
+      "latency_ms": 29.63
+    },
+    "hybrid": {
+      "precision@5": 0.1286,
+      "recall@5": 0.5357,
+      "ndcg@10": 0.4378,
+      "mrr": 0.4286,
+      "latency_ms": 31.17
+    },
+    "hybrid_rerank": {
+      "precision@5": 0.1714,
+      "recall@5": 0.75,
+      "ndcg@10": 0.6521,
+      "mrr": 0.6429,
+      "latency_ms": 9839.68
+    }
+  },
+  "refusal": {
+    "total_unanswerable": 6,
+    "refused_count": 4,
+    "refusal_accuracy": 0.6667,
+    "details": [
+      {
+        "id": "u01",
+        "text": "What is the current US Federal Reserve discount window primary credit interest rate?",
+        "refused": false,
+        "top_score": 0.5006
+      },
+      {
+        "id": "u02",
+        "text": "What are the SEBI total expense ratio slabs for equity mutual funds in 2026?",
+        "refused": false,
+        "top_score": 0.514
+      },
+      {
+        "id": "u03",
+        "text": "What is the GST penalty for late filing of GSTR-9 annual returns by manufacturing firms?",
+        "refused": true,
+        "top_score": 0.5006
+      },
+      {
+        "id": "u04",
+        "text": "What is the capital gains tax rate on cryptocurrency mining rewards in the European Union?",
+        "refused": true,
+        "top_score": 0.5108
+      },
+      {
+        "id": "u05",
+        "text": "When is the redemption maturity date for the 2026-27 Sovereign Gold Bond Tranche IV?",
+        "refused": true,
+        "top_score": 0.5078
+      },
+      {
+        "id": "u06",
+        "text": "What is the minimum FAA pilot flight-hour requirement for commercial jet certification?",
+        "refused": true,
+        "top_score": 0.5
+      }
+    ]
+  },
+  "faithfulness": {
+    "queries": 14,
+    "mode_used": "hybrid",
+    "mean_faithfulness": 0.8905,
+    "answers_fully_faithful": 5,
+    "uncited_claims": 0,
+    "invalid_citations": 0
+  }
+}

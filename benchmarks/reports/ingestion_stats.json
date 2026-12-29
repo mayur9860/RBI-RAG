@@ -1,0 +1,13 @@
+{
+  "files_fetched": 16,
+  "ingested_count": 16,
+  "skipped_empty": [],
+  "skipped_duplicates": [],
+  "failed": [],
+  "documents_in_db": 16,
+  "chunks_in_db": 330,
+  "total_tokens": 94772,
+  "elapsed_seconds": 11.239,
+  "docs_per_sec": 1.424,
+  "tokens_per_sec": 8432.13
+}

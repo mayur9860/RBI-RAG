@@ -1,0 +1,426 @@
+{
+  "corpus": {
+    "source": "rbi.org.in / rbidocs.rbi.org.in (authentic 2026 PDFs fetched 2026-12-29)",
+    "files_fetched": 16,
+    "ingested_count": 16,
+    "skipped_empty": [],
+    "skipped_duplicates": [],
+    "failed": [],
+    "documents_in_db": 16,
+    "chunks_in_db": 330,
+    "total_tokens": 94772,
+    "elapsed_seconds": 11.239,
+    "docs_per_sec": 1.424,
+    "tokens_per_sec": 8432.13
+  },
+  "query_set": {
+    "file": "evaluation/domain_track/real_rbi_queries.json",
+    "answerable_queries": 14,
+    "unanswerable_queries": 6,
+    "total_queries": 20
+  },
+  "track_b_hashing_lexical": {
+    "stack": "hashing+lexical",
+    "k": 5,
+    "queries": 14,
+    "retrieval": {
+      "bm25": {
+        "precision@5": 0.1429,
+        "recall@5": 0.5536,
+        "ndcg@10": 0.4365,
+        "mrr": 0.4107,
+        "latency_ms": 105.82
+      },
+      "dense": {
+        "precision@5": 0.1,
+        "recall@5": 0.3929,
+        "ndcg@10": 0.3145,
+        "mrr": 0.3214,
+        "latency_ms": 0.29
+      },
+      "hybrid": {
+        "precision@5": 0.1286,
+        "recall@5": 0.5357,
+        "ndcg@10": 0.4717,
+        "mrr": 0.4786,
+        "latency_ms": 1.01
+      },
+      "hybrid_rerank": {
+        "precision@5": 0.1,
+        "recall@5": 0.3929,
+        "ndcg@10": 0.3405,
+        "mrr": 0.3452,
+        "latency_ms": 3.67
+      }
+    },
+    "refusal": {
+      "total_unanswerable": 6,
+      "refused_count": 2,
+      "refusal_accuracy": 0.3333,
+      "details": [
+        {
+          "id": "u01",
+          "text": "What is the current US Federal Reserve discount window primary credit interest rate?",
+          "refused": false,
+          "top_score": 0.2449,
+          "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- 3961/03.64.00/ 2010-11 March 18,"
+        },
+        {
+          "id": "u02",
+          "text": "What are the SEBI total expense ratio slabs for equity mutual funds in 2026?",
+          "refused": false,
+          "top_score": 0.287,
+          "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- Equity Linked Mutual Funds Purch"
+        },
+        {
+          "id": "u03",
+          "text": "What is the GST penalty for late filing of GSTR-9 annual returns by manufacturing firms?",
+          "refused": true,
+          "top_score": 0.2719,
+          "answer_preview": "The indexed circulars do not contain enough information to answer this.\n\nThis is informational only, not legal or financial advice."
+        },
+        {
+          "id": "u04",
+          "text": "What is the capital gains tax rate on cryptocurrency mining rewards in the European Union?",
+          "refused": false,
+          "top_score": 0.243,
+          "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- Capital funds prescribed by othe"
+        },
+        {
+          "id": "u05",
+          "text": "When is the redemption maturity date for the 2026-27 Sovereign Gold Bond Tranche IV?",
+          "refused": true,
+          "top_score": 0.2553,
+          "answer_preview": "The indexed circulars do not contain enough information to answer this.\n\nThis is informational only, not legal or financial advice."
+        },
+        {
+          "id": "u06",
+          "text": "What is the minimum FAA pilot flight-hour requirement for commercial jet certification?",
+          "refused": false,
+          "top_score": 0.1897,
+          "answer_preview": "Based on RBI/IDMD/2016-17/29 \u2014 Master Direction IDMD.PDRD.01/03.64.00/2016-17 July 1, 2016, the indexed circulars state: [1]\n\n- The report of the statutory audi"
+        }
+      ]
+    },
+    "faithfulness": {
+      "queries": 14,
+      "mean_faithfulness": 0.8905,
+      "answers_fully_faithful": 5,
+      "uncited_claims": 0,
+      "invalid_citations": 0
+    }
+  },
+  "track_b_neural": {
+    "stack": "BAAI/bge-small-en-v1.5 + BAAI/bge-reranker-base (CPU)",
+    "k": 5,
+    "candidate_k": 20,
+    "queries": 14,
+    "retrieval": {
+      "bm25": {
+        "precision@5": 0.1429,
+        "recall@5": 0.5536,
+        "ndcg@10": 0.4365,
+        "mrr": 0.4107,
+        "latency_ms": 1.14
+      },
+      "dense": {
+        "precision@5": 0.1429,
+        "recall@5": 0.6071,
+        "ndcg@10": 0.4443,
+        "mrr": 0.4214,
+        "latency_ms": 29.63
+      },
+      "hybrid": {
+        "precision@5": 0.1286,
+        "recall@5": 0.5357,
+        "ndcg@10": 0.4378,
+        "mrr": 0.4286,
+        "latency_ms": 31.17
+      },
+      "hybrid_rerank": {
+        "precision@5": 0.1714,
+        "recall@5": 0.75,
+        "ndcg@10": 0.6521,
+        "mrr": 0.6429,
+        "latency_ms": 9839.68
+      }
+    },
+    "refusal": {
+      "total_unanswerable": 6,
+      "refused_count": 4,
+      "refusal_accuracy": 0.6667,
+      "details": [
+        {
+          "id": "u01",
+          "text": "What is the current US Federal Reserve discount window primary credit interest rate?",
+          "refused": false,
+          "top_score": 0.5006
+        },
+        {
+          "id": "u02",
+          "text": "What are the SEBI total expense ratio slabs for equity mutual funds in 2026?",
+          "refused": false,
+          "top_score": 0.514
+        },
+        {
+          "id": "u03",
+          "text": "What is the GST penalty for late filing of GSTR-9 annual returns by manufacturing firms?",
+          "refused": true,
+          "top_score": 0.5006
+        },
+        {
+          "id": "u04",
+          "text": "What is the capital gains tax rate on cryptocurrency mining rewards in the European Union?",
+          "refused": true,
+          "top_score": 0.5108
+        },
+        {
+          "id": "u05",
+          "text": "When is the redemption maturity date for the 2026-27 Sovereign Gold Bond Tranche IV?",
+          "refused": true,
+          "top_score": 0.5078
+        },
+        {
+          "id": "u06",
+          "text": "What is the minimum FAA pilot flight-hour requirement for commercial jet certification?",
+          "refused": true,
+          "top_score": 0.5
+        }
+      ]
+    },
+    "faithfulness": {
+      "queries": 14,
+      "mode_used": "hybrid",
+      "mean_faithfulness": 0.8905,
+      "answers_fully_faithful": 5,
+      "uncited_claims": 0,
+      "invalid_citations": 0
+    }
+  },
+  "chunking_ablation_hashing_hybrid": {
+    "fixed": {
+      "chunks": 219,
+      "resolved_queries": 14,
+      "precision@5": 0.2,
+      "recall@5": 0.7381,
+      "ndcg@10": 0.6434,
+      "mrr": 0.6631,
+      "latency_ms": 6.69
+    },
+    "recursive": {
+      "chunks": 319,
+      "resolved_queries": 13,
+      "precision@5": 0.1231,
+      "recall@5": 0.5256,
+      "ndcg@10": 0.4364,
+      "mrr": 0.4577,
+      "latency_ms": 8.66
+    },
+    "structure_aware": {
+      "chunks": 330,
+      "resolved_queries": 14,
+      "precision@5": 0.1286,
+      "recall@5": 0.5357,
+      "ndcg@10": 0.4717,
+      "mrr": 0.4786,
+      "latency_ms": 8.97
+    }
+  },
+  "systems_profile_hashing_lexical": {
+    "stage_latency": {
+      "corpus_chunks": 330,
+      "active_chunks": 330,
+      "runs": 60,
+      "top_k": 5,
+      "candidate_k": 40,
+      "embedding_provider": "hashing",
+      "embedding_model": "hashing:1024",
+      "reranker_provider": "lexical",
+      "stages": {
+        "bm25_ms": {
+          "mean": 0.893,
+          "p50": 0.847,
+          "p95": 1.353,
+          "p99": 1.689
+        },
+        "dense_ms": {
+          "mean": 0.412,
+          "p50": 0.385,
+          "p95": 0.658,
+          "p99": 0.796
+        },
+        "rrf_ms": {
+          "mean": 0.064,
+          "p50": 0.06,
+          "p95": 0.099,
+          "p99": 0.134
+        },
+        "rerank_ms": {
+          "mean": 2.999,
+          "p50": 2.919,
+          "p95": 3.966,
+          "p99": 4.68
+        },
+        "total_retrieval_ms": {
+          "mean": 4.369,
+          "p50": 4.138,
+          "p95": 5.79,
+          "p99": 6.558
+        },
+        "llm_ms": {
+          "mean": 189.752,
+          "p50": 171.172,
+          "p95": 265.495,
+          "p99": 275.243
+        }
+      }
+    },
+    "throughput_qps": {
+      "c=1": {
+        "concurrency": 1,
+        "requests": 60,
+        "wall_seconds": 0.277,
+        "qps": 216.32,
+        "latency_ms": {
+          "mean": 4.561,
+          "p50": 4.425,
+          "p95": 5.758,
+          "p99": 6.451
+        }
+      },
+      "c=4": {
+        "concurrency": 4,
+        "requests": 60,
+        "wall_seconds": 0.315,
+        "qps": 190.29,
+        "latency_ms": {
+          "mean": 19.876,
+          "p50": 18.73,
+          "p95": 36.425,
+          "p99": 50.676
+        }
+      },
+      "c=8": {
+        "concurrency": 8,
+        "requests": 60,
+        "wall_seconds": 0.32,
+        "qps": 187.3,
+        "latency_ms": {
+          "mean": 34.351,
+          "p50": 33.753,
+          "p95": 64.741,
+          "p99": 101.115
+        }
+      }
+    },
+    "qps_mode": "hybrid_rerank"
+  },
+  "track_a_beir_fiqa": {
+    "status": "deferred_upstream_throttle",
+    "reason": "TU Darmstadt host (public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip) throttled at ~10 KB/s (2.0 MB in 200s); cancelled to avoid stalling."
+  },
+  "supersession_proof_summary": {
+    "server_restarted": false,
+    "base_v1_chunks_before": 7,
+    "base_v1_chunks_after": 8,
+    "base_v1_active_after": 7,
+    "straddling_chunk_split_occurred": true,
+    "assertions": {
+      "default_excludes_deprecated": true,
+      "default_excludes_old_two_years_rule": false,
+      "default_returns_new_three_years_rule": true,
+      "audit_includes_deprecated": true,
+      "audit_surfaces_old_two_years_rule": true,
+      "partial_supersession_kept_active_chunks": true
+    }
+  },
+  "observed_failure_cases": [
+    {
+      "id": "split_chunk_header_prefix",
+      "title": "Stale [Section: 6...] prefix retained on surviving split chunk",
+      "detail": "When _split_chunk_by_scope splits a straddling chunk between \u00a76 (deprecated) and \u00a77 (active), section_ref updates to '7. Risk Categorisation' but the chunk_text body keeps the original '[Section: 6. Periodic Updation of KYC]' prefix banner."
+    },
+    {
+      "id": "bilingual_pdf_title_mojibake",
+      "title": "Hindi letterhead extracted as Document.title with mojibake",
+      "detail": "pypdf extracts the top Hindi banner line first on bilingual RBI PDFs, so auto-detected Document.title becomes garbled Devanagari ('\u092d\u093e\u0930\u0924\u0940\u092f \u0930\u095b\u0935\u0930\u094d \u092c\u0948\u0902\u0915') instead of the English circular title; numeric table rows in long PDFs (e.g. 'L 106 0 106 NO 2.29') can also trigger the heading regex."
+    },
+    {
+      "id": "lexical_reranker_degrades_real_pdfs",
+      "title": "Lexical fallback reranker degrades accuracy and refusal on real PDFs",
+      "detail": "On 16 real RBI PDFs (330 chunks), lexical reranking drops nDCG@10 from 0.472 (hybrid RRF) to 0.341 and gives 2/6 (33.3%) refusal accuracy. Switching to BAAI/bge-reranker-base lifts nDCG@10 to 0.652 and refusal to 4/6 (66.7%), at a ~2,250x CPU latency cost (9.8 s/query vs 4.4 ms/query)."
+    }
+  ],
+  "seed_baseline": {
+    "k": 5,
+    "embedding": "hashing",
+    "reranker": "lexical",
+    "retrieval": [
+      {
+        "config": "bm25",
+        "precision": 0.22285714285714286,
+        "recall": 1.0,
+        "ndcg": 0.9221057210165029,
+        "mrr": 0.8976190476190476,
+        "latency_ms": 56.25946000052084
+      },
+      {
+        "config": "dense",
+        "precision": 0.2057142857142857,
+        "recall": 0.9285714285714286,
+        "ndcg": 0.9284362397550332,
+        "mrr": 0.9428571428571428,
+        "latency_ms": 0.23420000049684728
+      },
+      {
+        "config": "hybrid",
+        "precision": 0.21714285714285717,
+        "recall": 0.9714285714285714,
+        "ndcg": 0.9446173231898529,
+        "mrr": 0.9357142857142857,
+        "latency_ms": 0.40717714333108496
+      },
+      {
+        "config": "hybrid_rerank",
+        "precision": 0.22285714285714286,
+        "recall": 1.0,
+        "ndcg": 0.9199554382906047,
+        "mrr": 0.8961904761904762,
+        "latency_ms": 2.6024314275543605
+      }
+    ],
+    "chunking": [
+      {
+        "config": "fixed (21 chunks)",
+        "precision": 0.2742857142857143,
+        "recall": 1.0,
+        "ndcg": 0.9362462442189007,
+        "mrr": 0.9152380952380952,
+        "latency_ms": 3.2378885712075447
+      },
+      {
+        "config": "recursive (26 chunks)",
+        "precision": 0.2285714285714286,
+        "recall": 1.0,
+        "ndcg": 0.9461116509708257,
+        "mrr": 0.9295238095238095,
+        "latency_ms": 2.614811428689531
+      },
+      {
+        "config": "structure_aware (33 chunks)",
+        "precision": 0.2342857142857143,
+        "recall": 0.9714285714285714,
+        "ndcg": 0.8913840097191761,
+        "mrr": 0.8676190476190476,
+        "latency_ms": 2.949682855978608
+      }
+    ],
+    "faithfulness": {
+      "queries": 35,
+      "mean_faithfulness": 0.8619047619047616,
+      "answers_fully_faithful": 7,
+      "uncited_claims": 0,
+      "invalid_citations": 0
+    }
+  }
+}
