@@ -1,0 +1,159 @@
+{
+  "track": "real_rbi_domain_track",
+  "corpus": "corpus/raw (16 authentic RBI PDFs fetched 2026-12-29)",
+  "judging_protocol": {
+    "grades": {
+      "2": "highly relevant - the passage directly answers the query",
+      "1": "partially relevant - the passage is on-topic and provides supporting context",
+      "0": "not relevant (implicit: anything not listed)"
+    },
+    "method": "Judgments are anchored to (doc_number, anchor_phrase) pairs verified against the 16 real RBI PDFs in data/clausetrack.db so relevance labels survive re-chunking across fixed, recursive, and structure_aware strategies.",
+    "known_limitations": "Single annotator; 14 answerable domain queries + 6 unanswerable out-of-scope queries for refusal accuracy."
+  },
+  "queries": [
+    {
+      "id": "r01",
+      "category": "exact_lookup",
+      "text": "Under RBI/CEPD/2025-26/381, which commercial banks must comply with the Internal Ombudsman Directions 2026?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/381", "anchor": "having 10 or more", "grade": 2}
+      ]
+    },
+    {
+      "id": "r02",
+      "category": "exact_lookup",
+      "text": "What rank and experience are required for appointing an Internal Ombudsman in commercial banks?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/381", "anchor": "General Manager in the RE of the Reserve Bank", "grade": 2}
+      ]
+    },
+    {
+      "id": "r03",
+      "category": "semantic_paraphrase",
+      "text": "Can an aggrieved bank customer submit their grievance straight to the Internal Ombudsman office?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/381", "anchor": "shall not handle complaints received directly from the complainants", "grade": 2}
+      ]
+    },
+    {
+      "id": "r04",
+      "category": "semantic_paraphrase",
+      "text": "What happens to the Internal Ombudsman position when the incumbent is temporarily unavailable?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/381", "anchor": "During the temporary absence of the IO, the Dy. IO may", "grade": 2}
+      ]
+    },
+    {
+      "id": "r05",
+      "category": "exact_lookup",
+      "text": "What kind of complaint system must a commercial bank deploy for Internal Ombudsman access?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/381", "anchor": "fully automated Complaints Management System", "grade": 2}
+      ]
+    },
+    {
+      "id": "r06",
+      "category": "exact_lookup",
+      "text": "For Small Finance Banks under RBI/CEPD/2025-26/382, what threshold triggers the Internal Ombudsman Directions?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/382", "anchor": "having 10 or more banking", "grade": 2}
+      ]
+    },
+    {
+      "id": "r07",
+      "category": "exact_lookup",
+      "text": "What rank is required for a Deputy Internal Ombudsman in Credit Information Companies under RBI/CEPD/2025-26/386?",
+      "judgments": [
+        {"doc": "RBI/CEPD/2025-26/386", "anchor": "Deputy General Manager in the RE under the purview", "grade": 2}
+      ]
+    },
+    {
+      "id": "r08",
+      "category": "exact_lookup",
+      "text": "Within how many days must Receiving Offices settle brokerage claims for Relief/Savings Bonds?",
+      "judgments": [
+        {"doc": "RBI/IDMD/2018-19/61", "anchor": "not later than 30 days from the date of subscription", "grade": 2}
+      ]
+    },
+    {
+      "id": "r09",
+      "category": "semantic_paraphrase",
+      "text": "How can a holder of Relief or Savings Bonds change or cancel an existing nomination?",
+      "judgments": [
+        {"doc": "RBI/IDMD/2018-19/61", "anchor": "fresh nomination in the prescribed manner", "grade": 2}
+      ]
+    },
+    {
+      "id": "r10",
+      "category": "exact_lookup",
+      "text": "What minimum G-Sec asset ratio must an applicant hold to become a Primary Dealer under RBI/IDMD/2016-17/29?",
+      "judgments": [
+        {"doc": "RBI/IDMD/2016-17/29", "anchor": "per cent of its total assets", "grade": 2}
+      ]
+    },
+    {
+      "id": "r11",
+      "category": "exact_lookup",
+      "text": "What is the role of District Level Consultative Committees in credit planning for SCs and STs?",
+      "judgments": [
+        {"doc": "RBI/2026-27/272", "anchor": "District Level Consultative Committees formed under the Lead Bank Scheme", "grade": 2}
+      ]
+    },
+    {
+      "id": "r12",
+      "category": "semantic_paraphrase",
+      "text": "Which digital Aadhaar-based life certificate system simplifies pension certificate submission for agency banks?",
+      "judgments": [
+        {"doc": "RBI/DGBA/2026-27/399", "anchor": "Jeevan Pramaan", "grade": 2}
+      ]
+    },
+    {
+      "id": "r13",
+      "category": "exact_lookup",
+      "text": "Under RBI/DGBA/2026-27/400, what payment rails operate 24x7 for agency banks collecting GST and direct taxes?",
+      "judgments": [
+        {"doc": "RBI/DGBA/2026-27/400", "anchor": "NEFT 24x7 and RTGS 24x7", "grade": 2}
+      ]
+    },
+    {
+      "id": "r14",
+      "category": "amendment_audit",
+      "text": "Which paragraph of the Master Direction is substituted by the 2026 Digital Banking Channels Authorisation Amendment for Payments Banks (RBI/DOR/2026-27/355)?",
+      "judgments": [
+        {"doc": "RBI/DOR/2026-27/355", "anchor": "Paragraph 8 of the Master Direction shall be substituted", "grade": 2}
+      ]
+    }
+  ],
+  "unanswerable_queries": [
+    {
+      "id": "u01",
+      "category": "out_of_scope",
+      "text": "What is the current US Federal Reserve discount window primary credit interest rate?"
+    },
+    {
+      "id": "u02",
+      "category": "out_of_scope",
+      "text": "What are the SEBI total expense ratio slabs for equity mutual funds in 2026?"
+    },
+    {
+      "id": "u03",
+      "category": "out_of_scope",
+      "text": "What is the GST penalty for late filing of GSTR-9 annual returns by manufacturing firms?"
+    },
+    {
+      "id": "u04",
+      "category": "out_of_scope",
+      "text": "What is the capital gains tax rate on cryptocurrency mining rewards in the European Union?"
+    },
+    {
+      "id": "u05",
+      "category": "out_of_scope",
+      "text": "When is the redemption maturity date for the 2026-27 Sovereign Gold Bond Tranche IV?"
+    },
+    {
+      "id": "u06",
+      "category": "out_of_scope",
+      "text": "What is the minimum FAA pilot flight-hour requirement for commercial jet certification?"
+    }
+  ]
+}
